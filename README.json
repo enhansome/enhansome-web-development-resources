@@ -15,8 +15,8 @@
             "id": 170236232,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T01:12:45Z",
-            "open_issues": 11,
+            "last_commit": "2026-11-30T06:53:15Z",
+            "open_issues": 12,
             "owner": "JustinBeckwith",
             "repo": "linkinator",
             "stars": 1292,
@@ -57,7 +57,7 @@
             "open_issues": 578,
             "owner": "BrowserSync",
             "repo": "browser-sync",
-            "stars": 12289,
+            "stars": 12290,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -151,7 +151,7 @@
             "id": 4090287,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-06T12:02:27Z",
+            "last_commit": "2026-11-30T00:11:33Z",
             "open_issues": 14,
             "owner": "paulmillr",
             "repo": "chokidar",
@@ -183,7 +183,7 @@
             "open_issues": 16,
             "owner": "remy",
             "repo": "nodemon",
-            "stars": 26664,
+            "stars": 26663,
             "topics": [
               "node",
               "nodemon",
@@ -371,7 +371,7 @@
             "open_issues": 268,
             "owner": "expressjs",
             "repo": "express",
-            "stars": 69696,
+            "stars": 69725,
             "topics": [
               "express",
               "javascript",
@@ -586,7 +586,7 @@
             "open_issues": 139,
             "owner": "highlightjs",
             "repo": "highlight.js",
-            "stars": 25022,
+            "stars": 25024,
             "topics": [
               "highlighting",
               "javascript",
@@ -613,7 +613,7 @@
             "open_issues": 208,
             "owner": "aFarkas",
             "repo": "lazysizes",
-            "stars": 17707,
+            "stars": 17708,
             "topics": [
               "javascript",
               "lazy-evaluation",
@@ -670,7 +670,7 @@
             "open_issues": 54,
             "owner": "CodeByZach",
             "repo": "pace",
-            "stars": 15580,
+            "stars": 15579,
             "topics": [
               "loading-animation",
               "loading-bar",
@@ -695,10 +695,10 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-19T15:25:38Z",
-            "open_issues": 470,
+            "open_issues": 471,
             "owner": "PrismJS",
             "repo": "prism",
-            "stars": 13085,
+            "stars": 13086,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -794,7 +794,7 @@
             "open_issues": 99,
             "owner": "turbolinks",
             "repo": "turbolinks",
-            "stars": 12557,
+            "stars": 12558,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -818,7 +818,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2026-11-20T18:14:39Z",
-            "open_issues": 405,
+            "open_issues": 408,
             "owner": "terser",
             "repo": "terser",
             "stars": 9368,
@@ -846,7 +846,7 @@
             "language": "JavaScript",
             "license": "NOASSERTION",
             "last_commit": "2024-11-22T08:11:38Z",
-            "open_issues": 48,
+            "open_issues": 49,
             "owner": "mishoo",
             "repo": "UglifyJS",
             "stars": 13367,
@@ -962,7 +962,7 @@
             "open_issues": 16,
             "owner": "mrmrs",
             "repo": "colors",
-            "stars": 9438,
+            "stars": 9439,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -983,7 +983,7 @@
             "open_issues": 219,
             "owner": "altercation",
             "repo": "solarized",
-            "stars": 16019,
+            "stars": 16017,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -1010,7 +1010,7 @@
             "open_issues": 329,
             "owner": "responsively-org",
             "repo": "responsively-app",
-            "stars": 25596,
+            "stars": 25600,
             "topics": [
               "contributions-welcome",
               "desktop-app",
@@ -1075,10 +1075,10 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-12T02:58:08Z",
-            "open_issues": 9,
+            "open_issues": 10,
             "owner": "go-nv",
             "repo": "goenv",
-            "stars": 2554,
+            "stars": 2555,
             "topics": [
               "bash",
               "go",
@@ -1105,8 +1105,8 @@
             "id": 8685986,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-23T02:53:22Z",
-            "open_issues": 15,
+            "last_commit": "2026-11-30T14:29:28Z",
+            "open_issues": 14,
             "owner": "nodenv",
             "repo": "nodenv",
             "stars": 2420,
@@ -1133,10 +1133,10 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-11-29T06:15:43Z",
-            "open_issues": 48,
+            "open_issues": 50,
             "owner": "pyenv",
             "repo": "pyenv",
-            "stars": 45188,
+            "stars": 45187,
             "topics": [
               "python",
               "shell"
@@ -1157,10 +1157,10 @@
             "language": "Shell",
             "license": "MIT",
             "last_commit": "2026-07-14T14:02:43Z",
-            "open_issues": 21,
+            "open_issues": 22,
             "owner": "rbenv",
             "repo": "rbenv",
-            "stars": 16755,
+            "stars": 16753,
             "topics": [
               "bash",
               "ruby",
@@ -1193,7 +1193,7 @@
             "open_issues": 319,
             "owner": "adam-p",
             "repo": "markdown-here",
-            "stars": 60241,
+            "stars": 60243,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -1214,7 +1214,7 @@
             "open_issues": 51,
             "owner": "tiimgreen",
             "repo": "github-cheat-sheet",
-            "stars": 60671,
+            "stars": 60699,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1244,10 +1244,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-09-02T02:10:47Z",
-            "open_issues": 103,
+            "open_issues": 102,
             "owner": "sindresorhus",
             "repo": "awesome",
-            "stars": 544762,
+            "stars": 545344,
             "topics": [
               "awesome",
               "awesome-list",
@@ -1271,10 +1271,10 @@
             "language": "Ruby",
             "license": null,
             "last_commit": "2024-06-02T22:46:41Z",
-            "open_issues": 67,
+            "open_issues": 68,
             "owner": "bayandin",
             "repo": "awesome-awesomeness",
-            "stars": 33814,
+            "stars": 33818,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -1319,7 +1319,7 @@
             "open_issues": 5,
             "owner": "bradtraversy",
             "repo": "design-resources-for-developers",
-            "stars": 67497,
+            "stars": 67508,
             "topics": []
           },
           "first_seen": "2026-08-28T17:24:56.319Z"
@@ -1350,7 +1350,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T14:09:48.260Z",
+    "last_updated": "2026-11-30T16:49:21.498Z",
     "original_repository_info": {
       "archived": false,
       "description": "A list of open source front-end tools and resources for web designers and developers.",
@@ -1359,7 +1359,7 @@
       "language": null,
       "license": null,
       "last_commit": "2024-08-10T15:40:25Z",
-      "open_issues": 24,
+      "open_issues": 25,
       "owner": "milanaryal",
       "repo": "web-development-resources",
       "stars": 221,
